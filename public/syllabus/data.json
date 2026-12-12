@@ -1,0 +1,4050 @@
+{
+ "generated": "2026-12-12",
+ "branches": [
+  {
+   "code": "CO",
+   "name": "Computer Engineering",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/CO1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (computer Group)",
+       "abbr": "WPC",
+       "code": "311002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311002-WPC-Engineering-Workshop-Practice-Computer-Group.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Graphics (electronics, Computer and Allied Branches)",
+       "abbr": "EGP",
+       "code": "311008",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311008-EGP-Engineering-Graphics-Electronics-Computer-And-Allied-Branche.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/CO2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Basic Electrical and Electronics Engineering",
+       "abbr": "BEE",
+       "code": "312302",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312302-BEE-Basic-Electrical-And-Electronics-Engineering.pdf"
+      },
+      {
+       "title": "Programming in C",
+       "abbr": "PIC",
+       "code": "312303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312303-PIC-Programming-In-C.pdf"
+      },
+      {
+       "title": "Linux Basics",
+       "abbr": "BLP",
+       "code": "312001",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312001-BLP-Linux-Basics.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/CO3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Data Structure Using C",
+       "abbr": "DSU",
+       "code": "313301",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313301-DSU-Data-Structure-Using-C.pdf"
+      },
+      {
+       "title": "Database Management System",
+       "abbr": "DMS",
+       "code": "313302",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313302-DMS-Database-Management-System.pdf"
+      },
+      {
+       "title": "Digital Techniques",
+       "abbr": "DTE",
+       "code": "313303",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313303-DTE-Digital-Techniques.pdf"
+      },
+      {
+       "title": "Object Oriented Programming Using C++",
+       "abbr": "OOP",
+       "code": "313304",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313304-OOP-Object-Oriented-Programming-Using-C.pdf"
+      },
+      {
+       "title": "Computer Graphics",
+       "abbr": "CGR",
+       "code": "313001",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313001-CGR-Computer-Graphics.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/CO4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Java Programming",
+       "abbr": "JPR",
+       "code": "314317",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314317-JPR-Java-Programming.pdf"
+      },
+      {
+       "title": "Data Communication and Computer Network",
+       "abbr": "DCN",
+       "code": "314318",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314318-DCN-Data-Communication-And-Computer-Network.pdf"
+      },
+      {
+       "title": "Microprocessor Programming",
+       "abbr": "MIC",
+       "code": "314321",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314321-MIC-Microprocessor-Programming.pdf"
+      },
+      {
+       "title": "Python Programming",
+       "abbr": "PWP",
+       "code": "314004",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314004-PWP-Python-Programming.pdf"
+      },
+      {
+       "title": "UI/UX Design",
+       "abbr": "UID",
+       "code": "314005",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314005-UID-Ui-Ux-Design.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/CO5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Operating System",
+       "abbr": "OSY",
+       "code": "315319",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315319-OSY-Operating-System.pdf"
+      },
+      {
+       "title": "Software Engineering",
+       "abbr": "STE",
+       "code": "315323",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315323-STE-Software-Engineering.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Advance Computer Network",
+       "abbr": "ACN",
+       "code": "315321",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315321-ACN-Advance-Computer-Network.pdf"
+      },
+      {
+       "title": "Cloud Computing",
+       "abbr": "CLC",
+       "code": "315325",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315325-CLC-Cloud-Computing.pdf"
+      },
+      {
+       "title": "Data Analytics",
+       "abbr": "DAN",
+       "code": "315326",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315326-DAN-Data-Analytics.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/CO6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Emerging Trends in Computer Engineering and Information Technology",
+       "abbr": "ETI",
+       "code": "316313",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316313-ETI-Emerging-Trends-In-Computer-Engineering-And-Information-Tech.pdf"
+      },
+      {
+       "title": "Software Testing",
+       "abbr": "SFT",
+       "code": "316314",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316314-SFT-Software-Testing.pdf"
+      },
+      {
+       "title": "Client Side Scripting",
+       "abbr": "CSS",
+       "code": "316005",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316005-CSS-Client-Side-Scripting.pdf"
+      },
+      {
+       "title": "Mobile Application Development",
+       "abbr": "MAD",
+       "code": "316006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316006-MAD-Mobile-Application-Development.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Digital Forensic and Hacking Techniques",
+       "abbr": "DFH",
+       "code": "316315",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316315-DFH-Digital-Forensic-And-Hacking-Techniques.pdf"
+      },
+      {
+       "title": "Machine Learning",
+       "abbr": "MAL",
+       "code": "316316",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316316-MAL-Machine-Learning.pdf"
+      },
+      {
+       "title": "Network and Information Security",
+       "abbr": "NIS",
+       "code": "316317",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316317-NIS-Network-And-Information-Security.pdf"
+      },
+      {
+       "title": "Rest Ful Web Designing and Internet Data Exchange",
+       "abbr": "RWD",
+       "code": "316375",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316375-RWD-Rest-Ful-Web-Designing-And-Internet-Data-Exchange.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IF",
+   "name": "Information Technology",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/IF1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (computer Group)",
+       "abbr": "WPC",
+       "code": "311002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311002-WPC-Engineering-Workshop-Practice-Computer-Group.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Graphics (electronics, Computer and Allied Branches)",
+       "abbr": "EGP",
+       "code": "311008",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311008-EGP-Engineering-Graphics-Electronics-Computer-And-Allied-Branche.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/IF2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Basic Electrical and Electronics Engineering",
+       "abbr": "BEE",
+       "code": "312302",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312302-BEE-Basic-Electrical-And-Electronics-Engineering.pdf"
+      },
+      {
+       "title": "Programming in C",
+       "abbr": "PIC",
+       "code": "312303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312303-PIC-Programming-In-C.pdf"
+      },
+      {
+       "title": "Linux Basics",
+       "abbr": "BLP",
+       "code": "312001",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312001-BLP-Linux-Basics.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/IF3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Data Structure Using C",
+       "abbr": "DSU",
+       "code": "313301",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313301-DSU-Data-Structure-Using-C.pdf"
+      },
+      {
+       "title": "Database Management System",
+       "abbr": "DMS",
+       "code": "313302",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313302-DMS-Database-Management-System.pdf"
+      },
+      {
+       "title": "Object Oriented Programming Using C++",
+       "abbr": "OOP",
+       "code": "313304",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313304-OOP-Object-Oriented-Programming-Using-C.pdf"
+      },
+      {
+       "title": "Digital Techniques and Microprocessors",
+       "abbr": "DTM",
+       "code": "313305",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313305-DTM-Digital-Techniques-And-Microprocessors.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Applied Multimedia Techniques",
+       "abbr": "AMT",
+       "code": "313003",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313003-AMT-Applied-Multimedia-Techniques.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/IF4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Java Programming",
+       "abbr": "JPR",
+       "code": "314317",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314317-JPR-Java-Programming.pdf"
+      },
+      {
+       "title": "Data Communication and Computer Network",
+       "abbr": "DCN",
+       "code": "314318",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314318-DCN-Data-Communication-And-Computer-Network.pdf"
+      },
+      {
+       "title": "Information Security",
+       "abbr": "INS",
+       "code": "314319",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314319-INS-Information-Security.pdf"
+      },
+      {
+       "title": "Python Programming",
+       "abbr": "PWP",
+       "code": "314004",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314004-PWP-Python-Programming.pdf"
+      },
+      {
+       "title": "Internet of Things",
+       "abbr": "IOT",
+       "code": "314006",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314006-IOT-Internet-Of-Things.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/IF5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Operating System",
+       "abbr": "OSY",
+       "code": "315319",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315319-OSY-Operating-System.pdf"
+      },
+      {
+       "title": "Software Engineering and Testing",
+       "abbr": "SET",
+       "code": "315332",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315332-SET-Software-Engineering-And-Testing.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Advance Computer Network",
+       "abbr": "ACN",
+       "code": "315321",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315321-ACN-Advance-Computer-Network.pdf"
+      },
+      {
+       "title": "Advance Database Management",
+       "abbr": "ADM",
+       "code": "315324",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315324-ADM-Advance-Database-Management.pdf"
+      },
+      {
+       "title": "Data Analytics",
+       "abbr": "DAN",
+       "code": "315326",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315326-DAN-Data-Analytics.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/IF6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Emerging Trends in Computer Engineering and Information Technology",
+       "abbr": "ETI",
+       "code": "316313",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316313-ETI-Emerging-Trends-In-Computer-Engineering-And-Information-Tech.pdf"
+      },
+      {
+       "title": "Wireless and Mobile Network",
+       "abbr": "WMN",
+       "code": "316325",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316325-WMN-Wireless-And-Mobile-Network.pdf"
+      },
+      {
+       "title": "Client Side Scripting",
+       "abbr": "CSS",
+       "code": "316005",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316005-CSS-Client-Side-Scripting.pdf"
+      },
+      {
+       "title": "Mobile Application Development",
+       "abbr": "MAD",
+       "code": "316006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316006-MAD-Mobile-Application-Development.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Digital Forensic and Hacking Techniques",
+       "abbr": "DFH",
+       "code": "316315",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316315-DFH-Digital-Forensic-And-Hacking-Techniques.pdf"
+      },
+      {
+       "title": "Machine Learning",
+       "abbr": "MAL",
+       "code": "316316",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316316-MAL-Machine-Learning.pdf"
+      },
+      {
+       "title": "Data Warehousing with Mining Techniques",
+       "abbr": "DWM",
+       "code": "316321",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316321-DWM-Data-Warehousing-With-Mining-Techniques.pdf"
+      },
+      {
+       "title": "Rest Ful Web Designing and Internet Data Exchange",
+       "abbr": "RWD",
+       "code": "316375",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316375-RWD-Rest-Ful-Web-Designing-And-Internet-Data-Exchange.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AN",
+   "name": "AI & Machine Learning",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/AN1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (computer Group)",
+       "abbr": "WPC",
+       "code": "311002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311002-WPC-Engineering-Workshop-Practice-Computer-Group.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Graphics (electronics, Computer and Allied Branches)",
+       "abbr": "EGP",
+       "code": "311008",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311008-EGP-Engineering-Graphics-Electronics-Computer-And-Allied-Branche.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/AN2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Basic Electrical and Electronics Engineering",
+       "abbr": "BEE",
+       "code": "312302",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312302-BEE-Basic-Electrical-And-Electronics-Engineering.pdf"
+      },
+      {
+       "title": "Programming in C",
+       "abbr": "PIC",
+       "code": "312303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312303-PIC-Programming-In-C.pdf"
+      },
+      {
+       "title": "Linux Basics",
+       "abbr": "BLP",
+       "code": "312001",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312001-BLP-Linux-Basics.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Web Page Designing",
+       "abbr": "WPD",
+       "code": "312004",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312004-WPD-Web-Page-Designing.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/AN3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Database Management System",
+       "abbr": "DMS",
+       "code": "313302",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313302-DMS-Database-Management-System.pdf"
+      },
+      {
+       "title": "Digital Techniques",
+       "abbr": "DTE",
+       "code": "313303",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313303-DTE-Digital-Techniques.pdf"
+      },
+      {
+       "title": "Data Structure Using Python",
+       "abbr": "DSP",
+       "code": "313306",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313306-DSP-Data-Structure-Using-Python.pdf"
+      },
+      {
+       "title": "Statistical Modelling for Machine Learning",
+       "abbr": "SML",
+       "code": "313307",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313307-SML-Statistical-Modelling-For-Machine-Learning.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Data Story Telling and Visualization",
+       "abbr": "DST",
+       "code": "313004",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313004-DST-Data-Story-Telling-And-Visualization.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/AN4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Java Programming",
+       "abbr": "JPR",
+       "code": "314317",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314317-JPR-Java-Programming.pdf"
+      },
+      {
+       "title": "Data Communication and Computer Network",
+       "abbr": "DCN",
+       "code": "314318",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314318-DCN-Data-Communication-And-Computer-Network.pdf"
+      },
+      {
+       "title": "Mathematics for Machine Learning",
+       "abbr": "MML",
+       "code": "314320",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314320-MML-Mathematics-For-Machine-Learning.pdf"
+      },
+      {
+       "title": "Microprocessor Programming",
+       "abbr": "MIC",
+       "code": "314321",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314321-MIC-Microprocessor-Programming.pdf"
+      },
+      {
+       "title": "UI/UX Design",
+       "abbr": "UID",
+       "code": "314005",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314005-UID-Ui-Ux-Design.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/AN5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Operating System",
+       "abbr": "OSY",
+       "code": "315319",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315319-OSY-Operating-System.pdf"
+      },
+      {
+       "title": "AI & ML Algorithm",
+       "abbr": "AMA",
+       "code": "315330",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315330-AMA-Ai-Ml-Algorithm.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Advance Database Management",
+       "abbr": "ADM",
+       "code": "315324",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315324-ADM-Advance-Database-Management.pdf"
+      },
+      {
+       "title": "Cloud Computing for Data Science",
+       "abbr": "CCD",
+       "code": "315327",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315327-CCD-Cloud-Computing-For-Data-Science.pdf"
+      },
+      {
+       "title": "Natural Language Processing",
+       "abbr": "NLP",
+       "code": "315329",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 1",
+       "file": "syllabus/course/315329-NLP-Natural-Language-Processing.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/AN6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Big Data Analytics",
+       "abbr": "BDA",
+       "code": "316318",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316318-BDA-Big-Data-Analytics.pdf"
+      },
+      {
+       "title": "Principles of Image Processing",
+       "abbr": "PIP",
+       "code": "316319",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316319-PIP-Principles-Of-Image-Processing.pdf"
+      },
+      {
+       "title": "Mobile Application Development",
+       "abbr": "MAD",
+       "code": "316006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316006-MAD-Mobile-Application-Development.pdf"
+      },
+      {
+       "title": "Network Managment and Administration",
+       "abbr": "NMA",
+       "code": "316007",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316007-NMA-Network-Managment-And-Administration.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Advanced Algorithm in AI & ML",
+       "abbr": "AAM",
+       "code": "316320",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316320-AAM-Advanced-Algorithm-In-Ai-Ml.pdf"
+      },
+      {
+       "title": "Data Warehousing with Mining Techniques",
+       "abbr": "DWM",
+       "code": "316321",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316321-DWM-Data-Warehousing-With-Mining-Techniques.pdf"
+      },
+      {
+       "title": "Reinforcement Learning",
+       "abbr": "RFL",
+       "code": "316323",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316323-RFL-Reinforcement-Learning.pdf"
+      },
+      {
+       "title": "Rest Ful Web Designing and Internet Data Exchange",
+       "abbr": "RWD",
+       "code": "316375",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective 2",
+       "file": "syllabus/course/316375-RWD-Rest-Ful-Web-Designing-And-Internet-Data-Exchange.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ME",
+   "name": "Mechanical Engineering",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/ME1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practices (mechanical, Electrical and Allied Branches)",
+       "abbr": "EWP",
+       "code": "311005",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311005-EWP-Engineering-Workshop-Practices-Mechanical-Electrical-And-All.pdf"
+      },
+      {
+       "title": "Engineering Graphics (civil, Electrical, Mechanical and Allied Branches)",
+       "abbr": "EGR",
+       "code": "311006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311006-EGR-Engineering-Graphics-Civil-Electrical-Mechanical-And-Allied-.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/ME2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Applied Physicsapplied Chemistry",
+       "abbr": "ASC",
+       "code": "312308",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312308-ASC-Applied-Physicsapplied-Chemistry.pdf"
+      },
+      {
+       "title": "Engineering Drawing",
+       "abbr": "EDG",
+       "code": "312311",
+       "type": "SEC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312311-EDG-Engineering-Drawing.pdf"
+      },
+      {
+       "title": "Engineering Mechanics",
+       "abbr": "EGM",
+       "code": "312312",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312312-EGM-Engineering-Mechanics.pdf"
+      },
+      {
+       "title": "Manufacturing Technology",
+       "abbr": "MPR",
+       "code": "312313",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312313-MPR-Manufacturing-Technology.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Manufacturing Technology",
+       "abbr": "MPR",
+       "code": "312313",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312313-MPR-Manufacturing-Technology.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/ME3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Strength of Materials",
+       "abbr": "SOM",
+       "code": "313308",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313308-SOM-Strength-Of-Materials.pdf"
+      },
+      {
+       "title": "Fluid Mechanics and Machinery",
+       "abbr": "FMM",
+       "code": "313309",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313309-FMM-Fluid-Mechanics-And-Machinery.pdf"
+      },
+      {
+       "title": "Thermal Engineering",
+       "abbr": "TEG",
+       "code": "313310",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313310-TEG-Thermal-Engineering.pdf"
+      },
+      {
+       "title": "Production Drawing",
+       "abbr": "PDR",
+       "code": "313311",
+       "type": "SEC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313311-PDR-Production-Drawing.pdf"
+      },
+      {
+       "title": "Basic Electrical and Electronics",
+       "abbr": "BEE",
+       "code": "312020",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312020-BEE-Basic-Electrical-And-Electronics.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Computer Aided Drafting",
+       "abbr": "CAD",
+       "code": "313006",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313006-CAD-Computer-Aided-Drafting.pdf"
+      },
+      {
+       "title": "Fundamentals of Python Programming",
+       "abbr": "FPP",
+       "code": "313007",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313007-FPP-Fundamentals-Of-Python-Programming.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/ME4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Theory of Machines",
+       "abbr": "TOM",
+       "code": "313313",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313313-TOM-Theory-Of-Machines.pdf"
+      },
+      {
+       "title": "Metrology and Measurement",
+       "abbr": "MAM",
+       "code": "313316",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313316-MAM-Metrology-And-Measurement.pdf"
+      },
+      {
+       "title": "Mechanical Engineering Materials",
+       "abbr": "MEM",
+       "code": "313317",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313317-MEM-Mechanical-Engineering-Materials.pdf"
+      },
+      {
+       "title": "Production Processes",
+       "abbr": "PPR",
+       "code": "314340",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314340-PPR-Production-Processes.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "EDS",
+       "code": "314014",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314014-EDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Basics of Mechatronics",
+       "abbr": "BOM",
+       "code": "314017",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314017-BOM-Basics-Of-Mechatronics.pdf"
+      },
+      {
+       "title": "CNC Programming",
+       "abbr": "CNC",
+       "code": "314018",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314018-CNC-Cnc-Programming.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/ME5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Emerging Trends in Mechanical Engineering",
+       "abbr": "ETM",
+       "code": "315363",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315363-ETM-Emerging-Trends-In-Mechanical-Engineering.pdf"
+      },
+      {
+       "title": "Power Engineering",
+       "abbr": "PER",
+       "code": "315371",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315371-PER-Power-Engineering.pdf"
+      },
+      {
+       "title": "Automobile Engineering",
+       "abbr": "AEN",
+       "code": "315372",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315372-AEN-Automobile-Engineering.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Product Design and Development",
+       "abbr": "PDD",
+       "code": "315367",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - I",
+       "file": "syllabus/course/315367-PDD-Product-Design-And-Development.pdf"
+      },
+      {
+       "title": "Heating Ventilation Air Conditioning",
+       "abbr": "HVA",
+       "code": "315373",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - I",
+       "file": "syllabus/course/315373-HVA-Heating-Ventilation-Air-Conditioning.pdf"
+      },
+      {
+       "title": "Power Plant Engineering",
+       "abbr": "PPE",
+       "code": "315374",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - I",
+       "file": "syllabus/course/315374-PPE-Power-Plant-Engineering.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/ME6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Design of Machine Elements",
+       "abbr": "DME",
+       "code": "316357",
+       "type": "DSC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316357-DME-Design-Of-Machine-Elements.pdf"
+      },
+      {
+       "title": "Industrial Engineering and Quality Control",
+       "abbr": "IEQ",
+       "code": "316362",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316362-IEQ-Industrial-Engineering-And-Quality-Control.pdf"
+      },
+      {
+       "title": "Industrial Hydraulics and Pneumatics",
+       "abbr": "IHP",
+       "code": "316363",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316363-IHP-Industrial-Hydraulics-And-Pneumatics.pdf"
+      },
+      {
+       "title": "3D Modelling and Additive Manufacturing",
+       "abbr": "3DM",
+       "code": "316013",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316013-3DM-3D-Modelling-And-Additive-Manufacturing.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Computer Integrated Manufacturing Systems",
+       "abbr": "CIM",
+       "code": "316359",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - II",
+       "file": "syllabus/course/316359-CIM-Computer-Integrated-Manufacturing-Systems.pdf"
+      },
+      {
+       "title": "Alternative Energy Sources and Energy Management",
+       "abbr": "AEM",
+       "code": "316364",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - II",
+       "file": "syllabus/course/316364-AEM-Alternative-Energy-Sources-And-Energy-Management.pdf"
+      },
+      {
+       "title": "Cold Chain Management",
+       "abbr": "CCM",
+       "code": "316365",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective - II",
+       "file": "syllabus/course/316365-CCM-Cold-Chain-Management.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CE",
+   "name": "Civil Engineering",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/CE1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Graphics (civil, Electrical, Mechanical and Allied Branches)",
+       "abbr": "EGR",
+       "code": "311006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311006-EGR-Engineering-Graphics-Civil-Electrical-Mechanical-And-Allied-.pdf"
+      },
+      {
+       "title": "Civil Engineering Workshop",
+       "abbr": "CEW",
+       "code": "311010",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311010-CEW-Civil-Engineering-Workshop.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/CE2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Applied Physicsapplied Chemistry",
+       "abbr": "ASC",
+       "code": "312308",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312308-ASC-Applied-Physicsapplied-Chemistry.pdf"
+      },
+      {
+       "title": "Engineering Mechanics",
+       "abbr": "EGM",
+       "code": "312312",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312312-EGM-Engineering-Mechanics.pdf"
+      },
+      {
+       "title": "Building Material and Construction",
+       "abbr": "BMC",
+       "code": "312338",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312338-BMC-Building-Material-And-Construction.pdf"
+      },
+      {
+       "title": "Surveying",
+       "abbr": "SUY",
+       "code": "312339",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312339-SUY-Surveying.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Surveying",
+       "abbr": "SUY",
+       "code": "312339",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312339-SUY-Surveying.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/CE3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Strength of Materials",
+       "abbr": "SOM",
+       "code": "313308",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313308-SOM-Strength-Of-Materials.pdf"
+      },
+      {
+       "title": "Advanced Surveying",
+       "abbr": "ASU",
+       "code": "313321",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313321-ASU-Advanced-Surveying.pdf"
+      },
+      {
+       "title": "Concrete Technology",
+       "abbr": "CTE",
+       "code": "313322",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313322-CTE-Concrete-Technology.pdf"
+      },
+      {
+       "title": "Highway Engineering",
+       "abbr": "HEN",
+       "code": "313323",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313323-HEN-Highway-Engineering.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Building Planning & Drawing with CAD",
+       "abbr": "BDC",
+       "code": "313009",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313009-BDC-Building-Planning-Drawing-With-Cad.pdf"
+      },
+      {
+       "title": "Construction Management",
+       "abbr": "CMA",
+       "code": "313010",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313010-CMA-Construction-Management.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/CE4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Railway, Bridge and Tunnel Engineering",
+       "abbr": "RBT",
+       "code": "314312",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314312-RBT-Railway-Bridge-And-Tunnel-Engineering.pdf"
+      },
+      {
+       "title": "Hydraulics",
+       "abbr": "HYD",
+       "code": "314303",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314303-HYD-Hydraulics.pdf"
+      },
+      {
+       "title": "Estimating, Costing and Valuation",
+       "abbr": "ECV",
+       "code": "314313",
+       "type": "DSC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314313-ECV-Estimating-Costing-And-Valuation.pdf"
+      },
+      {
+       "title": "Water and Wastewater Engineering",
+       "abbr": "WWE",
+       "code": "314314",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314314-WWE-Water-And-Wastewater-Engineering.pdf"
+      },
+      {
+       "title": "Geotechnical Engineering",
+       "abbr": "GTE",
+       "code": "314315",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314315-GTE-Geotechnical-Engineering.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/CE5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Theory of Structure",
+       "abbr": "TOS",
+       "code": "315313",
+       "type": "DSC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315313-TOS-Theory-Of-Structure.pdf"
+      },
+      {
+       "title": "Water Resource Engineering",
+       "abbr": "WRE",
+       "code": "315314",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315314-WRE-Water-Resource-Engineering.pdf"
+      },
+      {
+       "title": "Emerging Trends in Civil Engineering",
+       "abbr": "ETC",
+       "code": "315315",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315315-ETC-Emerging-Trends-In-Civil-Engineering.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Energy Conservation & Green Building",
+       "abbr": "ECG",
+       "code": "315316",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective I",
+       "file": "syllabus/course/315316-ECG-Energy-Conservation-Green-Building.pdf"
+      },
+      {
+       "title": "Precast & Prestressed Concrete Structures",
+       "abbr": "PPC",
+       "code": "315317",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective I",
+       "file": "syllabus/course/315317-PPC-Precast-Prestressed-Concrete-Structures.pdf"
+      },
+      {
+       "title": "Road Traffic Engineering",
+       "abbr": "TEN",
+       "code": "315318",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective I",
+       "file": "syllabus/course/315318-TEN-Road-Traffic-Engineering.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/CE6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Contracts and Billing",
+       "abbr": "CAB",
+       "code": "316307",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316307-CAB-Contracts-And-Billing.pdf"
+      },
+      {
+       "title": "Design of RCC and Steel Structures",
+       "abbr": "DRS",
+       "code": "316308",
+       "type": "DSC",
+       "paper": "4",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316308-DRS-Design-Of-Rcc-And-Steel-Structures.pdf"
+      },
+      {
+       "title": "Maintenance and Repairs of Structures",
+       "abbr": "MRS",
+       "code": "316309",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316309-MRS-Maintenance-And-Repairs-Of-Structures.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Building Services",
+       "abbr": "BSE",
+       "code": "316310",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective II",
+       "file": "syllabus/course/316310-BSE-Building-Services.pdf"
+      },
+      {
+       "title": "Earthquake Resistant Building",
+       "abbr": "ERB",
+       "code": "316311",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective II",
+       "file": "syllabus/course/316311-ERB-Earthquake-Resistant-Building.pdf"
+      },
+      {
+       "title": "Solid Waste Management",
+       "abbr": "SWM",
+       "code": "316312",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective II",
+       "file": "syllabus/course/316312-SWM-Solid-Waste-Management.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "EE",
+   "name": "Electrical Engineering",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/EE1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practices (mechanical, Electrical and Allied Branches)",
+       "abbr": "EWP",
+       "code": "311005",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311005-EWP-Engineering-Workshop-Practices-Mechanical-Electrical-And-All.pdf"
+      },
+      {
+       "title": "Engineering Graphics (civil, Electrical, Mechanical and Allied Branches)",
+       "abbr": "EGR",
+       "code": "311006",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311006-EGR-Engineering-Graphics-Civil-Electrical-Mechanical-And-Allied-.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/EE2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Applied Physicsapplied Chemistry",
+       "abbr": "ASC",
+       "code": "312308",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312308-ASC-Applied-Physicsapplied-Chemistry.pdf"
+      },
+      {
+       "title": "Elements of Electronics",
+       "abbr": "EOE",
+       "code": "312309",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312309-EOE-Elements-Of-Electronics.pdf"
+      },
+      {
+       "title": "Fundamental of Electrical Engineering",
+       "abbr": "FEE",
+       "code": "312310",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312310-FEE-Fundamental-Of-Electrical-Engineering.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Basic Mechanical Engineering",
+       "abbr": "BME",
+       "code": "312006",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312006-BME-Basic-Mechanical-Engineering.pdf"
+      },
+      {
+       "title": "Fundamental of Electrical Engineering",
+       "abbr": "FEE",
+       "code": "312310",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312310-FEE-Fundamental-Of-Electrical-Engineering.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/EE3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Electrical Circuits and Network",
+       "abbr": "ECN",
+       "code": "313332",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313332-ECN-Electrical-Circuits-And-Network.pdf"
+      },
+      {
+       "title": "Electrical Power Generation,transmission and Distribution",
+       "abbr": "GTD",
+       "code": "313333",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313333-GTD-Electrical-Power-Generation-Transmission-And-Distribution.pdf"
+      },
+      {
+       "title": "Electrical and Electronic Measurement",
+       "abbr": "EEM",
+       "code": "313334",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313334-EEM-Electrical-And-Electronic-Measurement.pdf"
+      },
+      {
+       "title": "Fundamentals of Power Electronics",
+       "abbr": "FPE",
+       "code": "313335",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313335-FPE-Fundamentals-Of-Power-Electronics.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Electrical Material and Wiring Practice",
+       "abbr": "EMW",
+       "code": "313015",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313015-EMW-Electrical-Material-And-Wiring-Practice.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/EE4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "D.c. Machines and Transformers",
+       "abbr": "DMT",
+       "code": "314322",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314322-DMT-D-C-Machines-And-Transformers.pdf"
+      },
+      {
+       "title": "Utilization of Electrical Energy",
+       "abbr": "UEE",
+       "code": "314323",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314323-UEE-Utilization-Of-Electrical-Energy.pdf"
+      },
+      {
+       "title": "Digital Electronics and Microcontroller Applications",
+       "abbr": "DEM",
+       "code": "314324",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314324-DEM-Digital-Electronics-And-Microcontroller-Applications.pdf"
+      },
+      {
+       "title": "Electrical Estimating and Contracting",
+       "abbr": "EEC",
+       "code": "314325",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314325-EEC-Electrical-Estimating-And-Contracting.pdf"
+      },
+      {
+       "title": "Computer Aided Drawing and Simulation",
+       "abbr": "CDS",
+       "code": "314008",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314008-CDS-Computer-Aided-Drawing-And-Simulation.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/EE5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "A.c. Machines Performance",
+       "abbr": "ACM",
+       "code": "315333",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315333-ACM-A-C-Machines-Performance.pdf"
+      },
+      {
+       "title": "Switchgear and Protection",
+       "abbr": "SGP",
+       "code": "315334",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315334-SGP-Switchgear-And-Protection.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Electric Vehicle Technology",
+       "abbr": "EVT",
+       "code": "315335",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-I",
+       "file": "syllabus/course/315335-EVT-Electric-Vehicle-Technology.pdf"
+      },
+      {
+       "title": "Power System Operation and Control",
+       "abbr": "PSO",
+       "code": "315336",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-I",
+       "file": "syllabus/course/315336-PSO-Power-System-Operation-And-Control.pdf"
+      },
+      {
+       "title": "Renewable Energy Technology",
+       "abbr": "RET",
+       "code": "315337",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-I",
+       "file": "syllabus/course/315337-RET-Renewable-Energy-Technology.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/EE6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Emerging Trends in Electrical Engineering",
+       "abbr": "ETE",
+       "code": "316326",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316326-ETE-Emerging-Trends-In-Electrical-Engineering.pdf"
+      },
+      {
+       "title": "Energy Conservation and Audit",
+       "abbr": "ECA",
+       "code": "316327",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316327-ECA-Energy-Conservation-And-Audit.pdf"
+      },
+      {
+       "title": "Maintenance of Electrical Equipments",
+       "abbr": "MEE",
+       "code": "316328",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316328-MEE-Maintenance-Of-Electrical-Equipments.pdf"
+      },
+      {
+       "title": "Basic Python Programming",
+       "abbr": "BPP",
+       "code": "313011",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313011-BPP-Basic-Python-Programming.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Industrial Automation",
+       "abbr": "EIA",
+       "code": "316329",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-II",
+       "file": "syllabus/course/316329-EIA-Industrial-Automation.pdf"
+      },
+      {
+       "title": "Industrial Drives and Control",
+       "abbr": "IDC",
+       "code": "316330",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-II",
+       "file": "syllabus/course/316330-IDC-Industrial-Drives-And-Control.pdf"
+      },
+      {
+       "title": "Power System Analysis",
+       "abbr": "PSA",
+       "code": "316331",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-II",
+       "file": "syllabus/course/316331-PSA-Power-System-Analysis.pdf"
+      },
+      {
+       "title": "Solar Technology and Maintenance",
+       "abbr": "SLR",
+       "code": "316373",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective-II",
+       "file": "syllabus/course/316373-SLR-Solar-Technology-And-Maintenance.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "EJ",
+   "name": "Electronics & Telecommunication",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/EJ1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (Electronics Group)",
+       "abbr": "EWP",
+       "code": "311007",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311007-EWP-Engineering-Workshop-Practice-Electronics-Group.pdf"
+      },
+      {
+       "title": "Engineering Graphics (electronics, Computer and Allied Branches)",
+       "abbr": "EGP",
+       "code": "311008",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311008-EGP-Engineering-Graphics-Electronics-Computer-And-Allied-Branche.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/EJ2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Basic Electronics",
+       "abbr": "BEL",
+       "code": "312314",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312314-BEL-Basic-Electronics.pdf"
+      },
+      {
+       "title": "Elements of Electrical Engineering",
+       "abbr": "EEE",
+       "code": "312315",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312315-EEE-Elements-Of-Electrical-Engineering.pdf"
+      },
+      {
+       "title": "Electronic Materials & Components",
+       "abbr": "EMC",
+       "code": "312316",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312316-EMC-Electronic-Materials-Components.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Electronics Workshop Practice",
+       "abbr": "EWP",
+       "code": "312008",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312008-EWP-Electronics-Workshop-Practice.pdf"
+      },
+      {
+       "title": "Programming in 'c' Language",
+       "abbr": "CPR",
+       "code": "312009",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312009-CPR-Programming-In-C-Language.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (Electronics Group)",
+       "abbr": "EWP",
+       "code": "311007",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311007-EWP-Engineering-Workshop-Practice-Electronics-Group.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      },
+      {
+       "title": "Electronics Workshop Practice",
+       "abbr": "EWP",
+       "code": "312008",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312008-EWP-Electronics-Workshop-Practice.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/EJ3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Digital Techniques",
+       "abbr": "DTE",
+       "code": "313303",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313303-DTE-Digital-Techniques.pdf"
+      },
+      {
+       "title": "Analog Electronics",
+       "abbr": "ATE",
+       "code": "313324",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313324-ATE-Analog-Electronics.pdf"
+      },
+      {
+       "title": "Circuits & Networks",
+       "abbr": "CKN",
+       "code": "313325",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313325-CKN-Circuits-Networks.pdf"
+      },
+      {
+       "title": "Principles of Electronic Communication",
+       "abbr": "PEC",
+       "code": "313326",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313326-PEC-Principles-Of-Electronic-Communication.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Basic Python Programming",
+       "abbr": "BPP",
+       "code": "313011",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313011-BPP-Basic-Python-Programming.pdf"
+      },
+      {
+       "title": "Electronic Measurements & Instrumentation",
+       "abbr": "EMI",
+       "code": "313012",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313012-EMI-Electronic-Measurements-Instrumentation.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/EJ4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Digital Communication Systems",
+       "abbr": "DCS",
+       "code": "314326",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314326-DCS-Digital-Communication-Systems.pdf"
+      },
+      {
+       "title": "Consumer Electronic Systems",
+       "abbr": "CEL",
+       "code": "314327",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314327-CEL-Consumer-Electronic-Systems.pdf"
+      },
+      {
+       "title": "Microcontroller & Applications",
+       "abbr": "MAA",
+       "code": "314328",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314328-MAA-Microcontroller-Applications.pdf"
+      },
+      {
+       "title": "Basic Power Electronics",
+       "abbr": "BPE",
+       "code": "314363",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314363-BPE-Basic-Power-Electronics.pdf"
+      },
+      {
+       "title": "Electronic Equipment Maintenance & Simulation",
+       "abbr": "MEE",
+       "code": "314009",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314009-MEE-Electronic-Equipment-Maintenance-Simulation.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/EJ5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Embedded System",
+       "abbr": "ESY",
+       "code": "315338",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315338-ESY-Embedded-System.pdf"
+      },
+      {
+       "title": "Mobile & Wireless Communication",
+       "abbr": "MWC",
+       "code": "315339",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315339-MWC-Mobile-Wireless-Communication.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Advance Power Electronics",
+       "abbr": "APE",
+       "code": "315340",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315340-APE-Advance-Power-Electronics.pdf"
+      },
+      {
+       "title": "IoT Applications",
+       "abbr": "IAU",
+       "code": "315341",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315341-IAU-Iot-Applications.pdf"
+      },
+      {
+       "title": "Microwave Engineering & Radar System",
+       "abbr": "MAR",
+       "code": "315342",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315342-MAR-Microwave-Engineering-Radar-System.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/EJ6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Emerging Trends in Electronics",
+       "abbr": "ETE",
+       "code": "316337",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316337-ETE-Emerging-Trends-In-Electronics.pdf"
+      },
+      {
+       "title": "Optical Network and Satellite Communication",
+       "abbr": "ONS",
+       "code": "316332",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316332-ONS-Optical-Network-And-Satellite-Communication.pdf"
+      },
+      {
+       "title": "Computer Network & Data Communication",
+       "abbr": "CND",
+       "code": "316338",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316338-CND-Computer-Network-Data-Communication.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Automation & PLC",
+       "abbr": "ATP",
+       "code": "316334",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316334-ATP-Automation-Plc.pdf"
+      },
+      {
+       "title": "Drone Technology",
+       "abbr": "DRT",
+       "code": "316335",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316335-DRT-Drone-Technology.pdf"
+      },
+      {
+       "title": "VLSI Applications",
+       "abbr": "VLS",
+       "code": "316340",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316340-VLS-Vlsi-Applications.pdf"
+      },
+      {
+       "title": "Solar Technology and Maintenance",
+       "abbr": "SOL",
+       "code": "316374",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316374-SOL-Solar-Technology-And-Maintenance.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
