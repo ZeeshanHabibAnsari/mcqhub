@@ -1,6 +1,6 @@
 // Channel links – change here when ready
 const LINKS = {
-  whatsapp: "", // paste the WhatsApp channel invite link here
+  whatsapp: "https://whatsapp.com/channel/0029VbECocs8qIzk20gybS3P",
 };
 
 const SEM_NAMES = ["", "1st", "2nd", "3rd", "4th", "5th", "6th"];
@@ -64,7 +64,24 @@ document.addEventListener("click", (e) => {
 });
 
 const wa = $("wa");
-if (LINKS.whatsapp) wa.href = LINKS.whatsapp; else wa.remove();
+if (LINKS.whatsapp) { wa.href = LINKS.whatsapp; $("popwa").href = LINKS.whatsapp; } else { wa.remove(); $("popwa").remove(); }
+
+// "Did you join?" popup: once after the first download, or after 12 s on the page; hidden for 3 days once closed
+const POPKEY = "mh_pop_until";
+function popAllowed() { try { return Date.now() > +(localStorage.getItem(POPKEY) || 0); } catch (e) { return !window._popShown; } }
+function popSnooze(days) { try { localStorage.setItem(POPKEY, String(Date.now() + days * 864e5)); } catch (e) {} }
+function showPop() {
+  if (window._popShown || !popAllowed()) return;
+  window._popShown = true; $("pop").hidden = false; $("popwa") ? $("popwa").focus() : $("popx").focus();
+}
+function hidePop(days) { $("pop").hidden = true; popSnooze(days); }
+$("popx").onclick = () => hidePop(3);
+$("popdone").onclick = () => hidePop(30);
+$("pop").addEventListener("click", (e) => { if (e.target.id === "pop") hidePop(3); });
+document.querySelectorAll(".poplinks a").forEach((a) => a.addEventListener("click", () => hidePop(30)));
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("pop").hidden) hidePop(3); });
+document.addEventListener("click", (e) => { if (e.target.closest(".dl")) setTimeout(showPop, 600); });
+setTimeout(showPop, 12000);
 
 fetch("syllabus/data.json").then((r) => r.json()).then((d) => {
   DATA = d;
