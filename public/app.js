@@ -17,7 +17,7 @@ function load() { try { return JSON.parse(localStorage.getItem("mh_pick") || "{}
 
 function chips() {
   $("branches").innerHTML = DATA.branches.map((b) =>
-    `<button type="button" class="chip" data-b="${b.code}" aria-pressed="${state.b === b.code}">${b.code}<small>${esc(b.name)}</small></button>`).join("");
+    `<button type="button" class="chip" data-b="${b.code}" aria-pressed="${state.b === b.code}">${b.label || b.code}<small>${esc(b.name)}</small></button>`).join("");
   $("sems").innerHTML = [1, 2, 3, 4, 5, 6].map((n) =>
     `<button type="button" class="chip" data-s="${n}" aria-pressed="${state.s === n}" aria-label="Semester ${n}">${n}</button>`).join("");
 }
@@ -38,7 +38,7 @@ function render() {
   const groups = {};
   sem.courses.filter((c) => c.kind === "elective").forEach((c) => (groups[c.group || "Elective"] ||= []).push(c));
   const exits = sem.courses.filter((c) => c.kind === "exit");
-  let h = `<h2>${br.code} ${SEM_NAMES[state.s]} semester (${br.code}${state.s}K)</h2><p class="sub">${esc(br.name)} · K scheme · ${sem.courses.length} courses</p>`;
+  let h = `<h2>${br.label || br.code} ${SEM_NAMES[state.s]} semester (${br.code}${state.s}K)</h2><p class="sub">${esc(br.name)} · K scheme · ${sem.courses.length} courses</p>`;
   h += `<ul class="list"><li class="row scheme"><div><div class="name">Teaching and examination scheme</div><div class="meta"><span>Credits, marks and paper duration of every course in ${br.code}${state.s}K</span></div></div><a class="dl" href="${sem.scheme}" download>${ICON}Download</a></li>${core.map(row).join("")}</ul>`;
   for (const g in groups) h += `<p class="group">${esc(g)}: you study any one</p><ul class="list">${groups[g].map(row).join("")}</ul>`;
   if (exits.length) h += `<p class="group">Exit option: only if you are leaving the diploma after this year</p><ul class="list">${exits.map(row).join("")}</ul>`;

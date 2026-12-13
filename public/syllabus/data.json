@@ -1143,7 +1143,7 @@
   },
   {
    "code": "AN",
-   "name": "AI & Machine Learning",
+   "name": "AN · AI & Machine Learning",
    "sems": [
     {
      "sem": 1,
@@ -1709,7 +1709,8 @@
       }
      ]
     }
-   ]
+   ],
+   "label": "AIML"
   },
   {
    "code": "ME",
@@ -4030,6 +4031,598 @@
        "kind": "elective",
        "group": "Elective",
        "file": "syllabus/course/316340-VLS-Vlsi-Applications.pdf"
+      },
+      {
+       "title": "Solar Technology and Maintenance",
+       "abbr": "SOL",
+       "code": "316374",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316374-SOL-Solar-Technology-And-Maintenance.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AO",
+   "name": "Automation & Robotics",
+   "sems": [
+    {
+     "sem": 1,
+     "scheme": "syllabus/scheme/AO1K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Basic Mathematics",
+       "abbr": "BMS",
+       "code": "311302",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311302-BMS-Basic-Mathematics.pdf"
+      },
+      {
+       "title": "Communication Skills (english)",
+       "abbr": "ENG",
+       "code": "311303",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311303-ENG-Communication-Skills-English.pdf"
+      },
+      {
+       "title": "Physicschemistry",
+       "abbr": "BSC",
+       "code": "311305",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311305-BSC-Physicschemistry.pdf"
+      },
+      {
+       "title": "Fundamentals of ICT",
+       "abbr": "ICT",
+       "code": "311001",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311001-ICT-Fundamentals-Of-Ict.pdf"
+      },
+      {
+       "title": "Yoga and Meditation",
+       "abbr": "YAM",
+       "code": "311003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311003-YAM-Yoga-And-Meditation.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (Electronics Group)",
+       "abbr": "EWP",
+       "code": "311007",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311007-EWP-Engineering-Workshop-Practice-Electronics-Group.pdf"
+      },
+      {
+       "title": "Engineering Graphics (electronics, Computer and Allied Branches)",
+       "abbr": "EGP",
+       "code": "311008",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/311008-EGP-Engineering-Graphics-Electronics-Computer-And-Allied-Branche.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 2,
+     "scheme": "syllabus/scheme/AO2K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Applied Mathematics",
+       "abbr": "AMS",
+       "code": "312301",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312301-AMS-Applied-Mathematics.pdf"
+      },
+      {
+       "title": "Applied Physicsapplied Chemistry",
+       "abbr": "ASC",
+       "code": "312308",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312308-ASC-Applied-Physicsapplied-Chemistry.pdf"
+      },
+      {
+       "title": "Basic Electronics",
+       "abbr": "BEL",
+       "code": "312314",
+       "type": "AEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312314-BEL-Basic-Electronics.pdf"
+      },
+      {
+       "title": "Elements of Electrical Engineering",
+       "abbr": "EEE",
+       "code": "312315",
+       "type": "SEC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312315-EEE-Elements-Of-Electrical-Engineering.pdf"
+      },
+      {
+       "title": "Professional Communication",
+       "abbr": "PCO",
+       "code": "312002",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312002-PCO-Professional-Communication.pdf"
+      },
+      {
+       "title": "Social and Life Skills",
+       "abbr": "SFS",
+       "code": "312003",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312003-SFS-Social-And-Life-Skills.pdf"
+      },
+      {
+       "title": "Electronics Workshop Practice",
+       "abbr": "EWP",
+       "code": "312008",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312008-EWP-Electronics-Workshop-Practice.pdf"
+      },
+      {
+       "title": "Programming in C",
+       "abbr": "CPR",
+       "code": "312019",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/312019-CPR-Programming-in-C.pdf"
+      },
+      {
+       "title": "Engineering Workshop Practice (Electronics Group)",
+       "abbr": "EWP",
+       "code": "311007",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311007-EWP-Engineering-Workshop-Practice-Electronics-Group.pdf"
+      },
+      {
+       "title": "Exit-internship01",
+       "abbr": "EI1",
+       "code": "311011",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/311011-EI1-Exit-Internship01.pdf"
+      },
+      {
+       "title": "Electronics Workshop Practice",
+       "abbr": "EWP",
+       "code": "312008",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312008-EWP-Electronics-Workshop-Practice.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 3,
+     "scheme": "syllabus/scheme/AO3K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Digital Techniques",
+       "abbr": "DTE",
+       "code": "313303",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313303-DTE-Digital-Techniques.pdf"
+      },
+      {
+       "title": "Control System & Components",
+       "abbr": "CSC",
+       "code": "313329",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313329-CSC-Control-System-Components.pdf"
+      },
+      {
+       "title": "Measurements & Automation Basics",
+       "abbr": "MAB",
+       "code": "313330",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313330-MAB-Measurements-Automation-Basics.pdf"
+      },
+      {
+       "title": "Sensor Technology",
+       "abbr": "STC",
+       "code": "313331",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313331-STC-Sensor-Technology.pdf"
+      },
+      {
+       "title": "Essence of Indian Constitution",
+       "abbr": "EIC",
+       "code": "313002",
+       "type": "VEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313002-EIC-Essence-Of-Indian-Constitution.pdf"
+      },
+      {
+       "title": "Basic Python Programming",
+       "abbr": "BPP",
+       "code": "313011",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313011-BPP-Basic-Python-Programming.pdf"
+      },
+      {
+       "title": "3D Modelling & Simulation",
+       "abbr": "SIM",
+       "code": "313014",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/313014-SIM-3D-Modelling-Simulation.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 4,
+     "scheme": "syllabus/scheme/AO4K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Environmental Education and Sustainability",
+       "abbr": "EES",
+       "code": "314301",
+       "type": "VEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314301-EES-Environmental-Education-And-Sustainability.pdf"
+      },
+      {
+       "title": "Microcontroller & Applications",
+       "abbr": "MAA",
+       "code": "314328",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314328-MAA-Microcontroller-Applications.pdf"
+      },
+      {
+       "title": "AI in Robotics",
+       "abbr": "AIR",
+       "code": "314333",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314333-AIR-AI-in-Robotics.pdf"
+      },
+      {
+       "title": "Principles of Robotics",
+       "abbr": "POR",
+       "code": "314334",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314334-POR-Principles-of-Robotics.pdf"
+      },
+      {
+       "title": "Automation Tools & Systems",
+       "abbr": "AAS",
+       "code": "314335",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314335-AAS-Automation-Tools-Systems.pdf"
+      },
+      {
+       "title": "Basics of Robotic Process Automation",
+       "abbr": "RPA",
+       "code": "314011",
+       "type": "DSC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/314011-RPA-Basics-of-Robotic-Process-Automation.pdf"
+      },
+      {
+       "title": "Exit Industrial Training (Full Time)",
+       "abbr": "EXIT",
+       "code": "312021",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312021-EXIT-Exit-Industrial-Training-Full-Time.pdf"
+      },
+      {
+       "title": "Second Year Exit Course (Online)",
+       "abbr": "SYEC",
+       "code": "312022",
+       "type": "SEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "exit",
+       "group": "",
+       "file": "syllabus/course/312022-SYEC-Second-Year-Exit-Course-Online.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 5,
+     "scheme": "syllabus/scheme/AO5K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Embedded System",
+       "abbr": "ESY",
+       "code": "315338",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315338-ESY-Embedded-System.pdf"
+      },
+      {
+       "title": "ML in Robotics",
+       "abbr": "MIR",
+       "code": "315350",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315350-MIR-ML-in-Robotics.pdf"
+      },
+      {
+       "title": "Entrepreneurship Development and Startups",
+       "abbr": "ENDS",
+       "code": "315002",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315002-ENDS-Entrepreneurship-Development-And-Startups.pdf"
+      },
+      {
+       "title": "Seminar and Project Initiation Course",
+       "abbr": "SPI",
+       "code": "315003",
+       "type": "AEC",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315003-SPI-Seminar-And-Project-Initiation-Course.pdf"
+      },
+      {
+       "title": "Internship(12 Weeks)",
+       "abbr": "ITR",
+       "code": "315004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315004-ITR-Internship-12-Weeks.pdf"
+      },
+      {
+       "title": "Digital Signal Processing",
+       "abbr": "DSP",
+       "code": "315343",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315343-DSP-Digital-Signal-Processing.pdf"
+      },
+      {
+       "title": "3D Printing",
+       "abbr": "TDP",
+       "code": "315351",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315351-TDP-3D-Printing.pdf"
+      },
+      {
+       "title": "Industrial Process Control",
+       "abbr": "IPC",
+       "code": "315352",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/315352-IPC-Industrial-Process-Control.pdf"
+      }
+     ]
+    },
+    {
+     "sem": 6,
+     "scheme": "syllabus/scheme/AO6K-Scheme.pdf",
+     "courses": [
+      {
+       "title": "Management",
+       "abbr": "MAN",
+       "code": "315301",
+       "type": "AEC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/315301-MAN-Management.pdf"
+      },
+      {
+       "title": "Emerging Trends in Electronics",
+       "abbr": "ETE",
+       "code": "316337",
+       "type": "DSC",
+       "paper": "1.5",
+       "exam": "online",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316337-ETE-Emerging-Trends-In-Electronics.pdf"
+      },
+      {
+       "title": "Industrial Internet of Things",
+       "abbr": "IIT",
+       "code": "316342",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316342-IIT-Industrial-Internet-of-Things.pdf"
+      },
+      {
+       "title": "Industrial Robotics and Applications",
+       "abbr": "ARS",
+       "code": "316343",
+       "type": "DSC",
+       "paper": "3",
+       "exam": "written",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316343-ARS-Industrial-Robotics-and-Applications.pdf"
+      },
+      {
+       "title": "Capstone Project",
+       "abbr": "CPE",
+       "code": "316004",
+       "type": "INP",
+       "paper": "-",
+       "exam": "none",
+       "kind": "core",
+       "group": "",
+       "file": "syllabus/course/316004-CPE-Capstone-Project.pdf"
+      },
+      {
+       "title": "Drone Technology",
+       "abbr": "DRT",
+       "code": "316335",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316335-DRT-Drone-Technology.pdf"
+      },
+      {
+       "title": "VLSI Applications",
+       "abbr": "VLS",
+       "code": "316340",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316340-VLS-Vlsi-Applications.pdf"
+      },
+      {
+       "title": "Ar & Vr",
+       "abbr": "AVA",
+       "code": "316344",
+       "type": "DSE",
+       "paper": "3",
+       "exam": "written",
+       "kind": "elective",
+       "group": "Elective",
+       "file": "syllabus/course/316344-AVA-Ar-Vr.pdf"
       },
       {
        "title": "Solar Technology and Maintenance",
