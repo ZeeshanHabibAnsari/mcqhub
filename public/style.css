@@ -23,8 +23,7 @@ a{color:var(--ink)}
 .brand span{color:var(--ink)}
 .top nav{display:flex;gap:16px;font-size:15px;flex-wrap:wrap}
 .top nav a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--ink)}
-.soon{color:var(--muted)}
-.soon::after{content:" · soon";font-size:12px}
+
 
 main{max-width:960px;margin:0 auto;padding:0 12px 40px}
 
@@ -103,7 +102,6 @@ details p{margin:8px 0 0;color:var(--muted);max-width:68ch}
   .sems{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
   .sems .chip{min-width:0;padding:7px 0}
   .top{padding:12px 14px}
-  .top nav .soon::after{content:""}
 }
 
 /* join popup */
@@ -117,3 +115,9 @@ details p{margin:8px 0 0;color:var(--muted);max-width:68ch}
 .popx{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;background:none;font-size:28px;line-height:1;color:var(--muted);cursor:pointer;border-radius:8px}
 .popdone{display:block;margin:12px auto 0;background:none;border:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer;padding:8px}
 @media (min-width:600px){.pop{align-items:center}}
+
+.top nav a[aria-current="page"]{border-bottom:2px solid var(--ink)}
+.top nav a:not([aria-current]){border-bottom:2px solid transparent;color:var(--graphite);font-weight:400}
+.soonbadge{font-size:11px;font-weight:700;color:#7a5a00;background:var(--hi);border-radius:4px;padding:1px 5px;margin-left:2px;vertical-align:2px}
+.soonlist{margin:0 0 18px;padding-left:22px;max-width:56ch}
+.soonlist li{margin:4px 0}
