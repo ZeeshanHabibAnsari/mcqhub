@@ -5,6 +5,7 @@ const LINKS = {
 
 const SEM_NAMES = ["", "1st", "2nd", "3rd", "4th", "5th", "6th"];
 const EXAM = { written: "Written", online: "Online MCQ", none: "No theory paper" };
+const EYE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 3C4.4 3 1.7 5.6 1 8c.7 2.4 3.4 5 7 5s6.3-2.6 7-5c-.7-2.4-3.4-5-7-5zm0 8.2A3.2 3.2 0 1 1 8 4.8a3.2 3.2 0 0 1 0 6.4zM8 6.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/></svg>';
 const ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M7 1h2v7.6l2.3-2.3 1.4 1.4L8 12.4 3.3 7.7l1.4-1.4L7 8.6V1zM2 13h12v2H2z"/></svg>';
 
 let DATA = null;
@@ -25,7 +26,7 @@ function chips() {
 function row(c) {
   const tag = `<span class="tag ${c.exam}">${EXAM[c.exam]}${c.exam !== "none" && c.paper !== "-" ? ` · ${c.paper} hrs` : ""}</span>`;
   return `<li class="row"><div><div class="name">${esc(c.title)}</div><div class="meta"><span>${c.code}</span><span>${esc(c.abbr)}</span>${tag}</div></div>
-    <a class="dl" href="${c.file}" download>${ICON}Download</a></li>`;
+    <div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(c.file)}">${EYE}View</a><a class="dl" href="${c.file}" download>${ICON}Download</a></div></li>`;
 }
 
 function render() {
@@ -39,7 +40,7 @@ function render() {
   sem.courses.filter((c) => c.kind === "elective").forEach((c) => (groups[c.group || "Elective"] ||= []).push(c));
   const exits = sem.courses.filter((c) => c.kind === "exit");
   let h = `<h2>${br.label || br.code} ${SEM_NAMES[state.s]} semester (${br.code}${state.s}K)</h2><p class="sub">${esc(br.name)} · K scheme · ${sem.courses.length} courses</p>`;
-  h += `<ul class="list"><li class="row scheme"><div><div class="name">Teaching and examination scheme</div><div class="meta"><span>Credits, marks and paper duration of every course in ${br.code}${state.s}K</span></div></div><a class="dl" href="${sem.scheme}" download>${ICON}Download</a></li>${core.map(row).join("")}</ul>`;
+  h += `<ul class="list"><li class="row scheme"><div><div class="name">Teaching and examination scheme</div><div class="meta"><span>Credits, marks and paper duration of every course in ${br.code}${state.s}K</span></div></div><div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(sem.scheme)}">${EYE}View</a><a class="dl" href="${sem.scheme}" download>${ICON}Download</a></div></li>${core.map(row).join("")}</ul>`;
   for (const g in groups) h += `<p class="group">${esc(g)}: you study any one</p><ul class="list">${groups[g].map(row).join("")}</ul>`;
   if (exits.length) h += `<p class="group">Exit option: only if you are leaving the diploma after this year</p><ul class="list">${exits.map(row).join("")}</ul>`;
   h += `<p class="share">Friends in ${br.code}${state.s}K? <button type="button" id="sharebtn">Copy link to this page</button></p>`;

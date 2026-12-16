@@ -128,3 +128,8 @@ h3.course small{font-weight:400;color:#5b6170;margin-left:6px}
 .soonbox{border:2px dashed #c9d3ea;border-radius:12px;padding:20px;max-width:620px}
 .soonbox h2{margin:6px 0}
 .soonbox .j{display:inline-block;margin-top:8px}
+
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.vw{display:inline-flex;align-items:center;gap:6px;color:var(--ink);background:#fff;border:2px solid var(--ink);text-decoration:none;font-weight:700;padding:7px 12px;border-radius:6px;white-space:nowrap}
+.vw:hover{background:#eef3ff}
+.vw svg{width:16px;height:16px}
