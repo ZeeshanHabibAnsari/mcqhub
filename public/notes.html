@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free notes for MSBTE K-scheme | MCQ Hub</title>
-<meta name="description" content="Unit-wise notes and model answers for MSBTE K-scheme courses, free to download.">
-<meta property="og:title" content="MSBTE K-Scheme Syllabus – free PDFs | MCQ Hub">
-<meta property="og:description" content="Official syllabus for every branch and semester. Pick yours and download.">
+<title>Free unit-wise notes for MSBTE K-scheme | MCQ Hub</title>
+<meta name="description" content="Free unit-wise notes PDFs for MSBTE K-scheme. Computer Engineering 2nd, 4th and 6th semester out now; more branches coming soon.">
+<meta property="og:title" content="Free unit-wise notes – MSBTE K-scheme | MCQ Hub">
+<meta property="og:description" content="Simple-English notes for every unit, with past-paper tags. Free download, no login.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
@@ -17,39 +17,53 @@
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-
 <header class="top">
   <a class="brand" href="./">MCQ<span>Hub</span></a>
   <nav aria-label="Sections">
     <a href="./">Syllabus</a>
-    <a href="notes.html" aria-current="page">Free notes <small class="soonbadge">soon</small></a>
+    <a href="notes.html" aria-current="page">Free notes <small class="newbadge">new</small></a>
     <a href="vvimp.html">VVIMP <small class="soonbadge">soon</small></a>
   </nav>
 </header>
 <main>
   <section class="page" aria-labelledby="h1">
     <div class="sheet">
-      <p class="note"><mark>Coming soon</mark></p>
-      <h1 id="h1">Free notes for every branch and semester</h1>
-      <p class="lead">Unit-wise notes and model answers for MSBTE K-scheme courses, free to download.</p>
-      <ul class="soonlist"><li>Unit-wise short notes</li><li>Model answer papers</li><li>Important diagrams and formulas</li></ul>
-      <p class="lead">Until then, download your syllabus for free.</p>
-      <a class="dl" href="./">Open syllabus downloads</a>
+      <h1 id="h1">Free unit-wise notes</h1>
+      <p class="note"><mark>One PDF per unit · simple English · free · no login</mark></p>
+      <p class="lead">Every topic of the official syllabus, explained simply, with the MSBTE papers each topic came in. Programs are tested and their real output is shown.</p>
+      <form class="picker" onsubmit="return false">
+        <fieldset><legend>Branch</legend><div class="chips" id="branches"></div></fieldset>
+        <fieldset><legend>Semester</legend><div class="chips sems" id="sems"></div></fieldset>
+      </form>
     </div>
   </section>
+  <section class="results" id="results" aria-live="polite"></section>
   <section class="join" aria-labelledby="joinh">
-    <h2 id="joinh">Get it the day it's ready</h2>
-    <p>We announce new material on our channels first.</p>
+    <h2 id="joinh">New notes come to the channel first</h2>
+    <p>Join to get the next branch and semester the day it is out.</p>
     <div class="joinlinks">
-      <a class="j wa" href="https://whatsapp.com/channel/0029VbECocs8qIzk20gybS3P" target="_blank" rel="noopener">Join WhatsApp channel</a>
+      <a class="j wa" id="wa" href="#" target="_blank" rel="noopener">Join WhatsApp channel</a>
       <a class="j tg" href="https://t.me/mcqhub_kscheme" target="_blank" rel="noopener">Join Telegram</a>
       <a class="j ig" href="https://instagram.com/msbte.mcq.hub" target="_blank" rel="noopener">Follow @msbte.mcq.hub</a>
     </div>
   </section>
 </main>
 <footer class="foot">
-  <p>MCQ Hub is run by students for MSBTE diploma students. We are not part of MSBTE.</p>
+  <p>MCQ Hub is run by students for MSBTE diploma students. We are not part of MSBTE. Notes are written by MCQ Hub following the official syllabus.</p>
   <p>Contact: <a href="mailto:msbtemcqhub@gmail.com">msbtemcqhub@gmail.com</a></p>
 </footer>
+<div class="pop" id="pop" hidden>
+  <div class="popbox" role="dialog" aria-modal="true" aria-labelledby="poph">
+    <button type="button" class="popx" id="popx" aria-label="Close">×</button>
+    <h2 id="poph">Did you join our WhatsApp channel?</h2>
+    <p>New notes, syllabus updates and important questions are posted there first. Join WhatsApp or Telegram so you don't miss them.</p>
+    <div class="poplinks">
+      <a class="j wa" id="popwa" href="#" target="_blank" rel="noopener">Join WhatsApp channel</a>
+      <a class="j tg" href="https://t.me/mcqhub_kscheme" target="_blank" rel="noopener">Join Telegram</a>
+    </div>
+    <button type="button" class="popdone" id="popdone">I've already joined</button>
+  </div>
+</div>
+<script src="notes.js"></script>
 </body>
 </html>

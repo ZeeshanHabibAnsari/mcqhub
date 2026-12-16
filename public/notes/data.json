@@ -1,0 +1,420 @@
+{
+ "branches": {
+  "CO": [
+   {
+    "sem": 2,
+    "courses": [
+     {
+      "abbr": "AMS",
+      "code": "312301",
+      "title": "Applied Mathematics",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Indefinite Integration",
+        "marks": 20,
+        "pages": 6,
+        "file": "notes/CO/CO2K/AMS/CO2K_AMS_312301_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Definite Integration",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/CO/CO2K/AMS/CO2K_AMS_312301_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Differential Equation",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/CO/CO2K/AMS/CO2K_AMS_312301_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Numerical Methods",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/CO/CO2K/AMS/CO2K_AMS_312301_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Probability Distribution",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/CO/CO2K/AMS/CO2K_AMS_312301_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "PIC",
+      "code": "312303",
+      "title": "Programming in 'C'",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basics of 'C' Programming",
+        "marks": 12,
+        "pages": 7,
+        "file": "notes/CO/CO2K/PIC/CO2K_PIC_312303_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Control Structures",
+        "marks": 16,
+        "pages": 10,
+        "file": "notes/CO/CO2K/PIC/CO2K_PIC_312303_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Arrays and Structure",
+        "marks": 16,
+        "pages": 9,
+        "file": "notes/CO/CO2K/PIC/CO2K_PIC_312303_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Functions",
+        "marks": 14,
+        "pages": 8,
+        "file": "notes/CO/CO2K/PIC/CO2K_PIC_312303_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Pointers",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/CO/CO2K/PIC/CO2K_PIC_312303_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 4,
+    "courses": [
+     {
+      "abbr": "JPR",
+      "code": "314317",
+      "title": "Java Programming",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basic Syntactical Constructs in Java",
+        "marks": 12,
+        "pages": 17,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Inheritance, Interface and Packages",
+        "marks": 12,
+        "pages": 10,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Exception Handling and Multithreading",
+        "marks": 12,
+        "pages": 9,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Event Handling using AWT & Swing Components",
+        "marks": 16,
+        "pages": 11,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Basics of Network Programming",
+        "marks": 10,
+        "pages": 9,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit5_Notes.pdf"
+       },
+       {
+        "n": 6,
+        "title": "Interacting with Database",
+        "marks": 8,
+        "pages": 6,
+        "file": "notes/CO/CO4K/JPR/CO4K_JPR_314317_Unit6_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DCN",
+      "code": "314318",
+      "title": "Data Communication and Computer Network",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Fundamentals of Data Communication and Computer Network",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/CO/CO4K/DCN/CO4K_DCN_314318_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Transmission Media and Switching",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/CO/CO4K/DCN/CO4K_DCN_314318_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Error Detection and Correction",
+        "marks": 14,
+        "pages": 7,
+        "file": "notes/CO/CO4K/DCN/CO4K_DCN_314318_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Network Communication Models",
+        "marks": 18,
+        "pages": 9,
+        "file": "notes/CO/CO4K/DCN/CO4K_DCN_314318_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Network Topologies and Network Devices",
+        "marks": 8,
+        "pages": 5,
+        "file": "notes/CO/CO4K/DCN/CO4K_DCN_314318_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "MIC",
+      "code": "314321",
+      "title": "Microprocessor Programming",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "8086 - 16 Bit Microprocessor",
+        "marks": 14,
+        "pages": 8,
+        "file": "notes/CO/CO4K/MIC/CO4K_MIC_314321_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "The Art of Assembly Language Programming",
+        "marks": 8,
+        "pages": 6,
+        "file": "notes/CO/CO4K/MIC/CO4K_MIC_314321_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Instruction Set of 8086 Microprocessor",
+        "marks": 18,
+        "pages": 8,
+        "file": "notes/CO/CO4K/MIC/CO4K_MIC_314321_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Assembly Language Programming",
+        "marks": 20,
+        "pages": 15,
+        "file": "notes/CO/CO4K/MIC/CO4K_MIC_314321_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Procedure and Macro",
+        "marks": 10,
+        "pages": 6,
+        "file": "notes/CO/CO4K/MIC/CO4K_MIC_314321_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 6,
+    "courses": [
+     {
+      "abbr": "SFT",
+      "code": "316314",
+      "title": "Software Testing",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Software Testing and Testing Methods",
+        "marks": 14,
+        "pages": 7,
+        "file": "notes/CO/CO6K/SFT/CO6K_SFT_316314_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Types and Levels of Testing",
+        "marks": 18,
+        "pages": 6,
+        "file": "notes/CO/CO6K/SFT/CO6K_SFT_316314_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Test Management",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/CO/CO6K/SFT/CO6K_SFT_316314_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Defect Management",
+        "marks": 10,
+        "pages": 5,
+        "file": "notes/CO/CO6K/SFT/CO6K_SFT_316314_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Testing Tools and Measurements",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/CO/CO6K/SFT/CO6K_SFT_316314_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "NIS",
+      "code": "316317",
+      "title": "Network and Information Security",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Computer and Information Security",
+        "marks": 12,
+        "pages": 7,
+        "file": "notes/CO/CO6K/NIS/CO6K_NIS_316317_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "User Authentication and Access Control",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/CO/CO6K/NIS/CO6K_NIS_316317_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Cryptography",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/CO/CO6K/NIS/CO6K_NIS_316317_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Firewall and Encryption Algorithms",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/CO/CO6K/NIS/CO6K_NIS_316317_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Network and Database Security",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/CO/CO6K/NIS/CO6K_NIS_316317_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DFH",
+      "code": "316315",
+      "title": "Digital Forensic and Hacking Techniques",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Digital Forensics",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/CO/CO6K/DFH/CO6K_DFH_316315_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Digital Forensic Investigation Models",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/CO/CO6K/DFH/CO6K_DFH_316315_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Digital Evidences",
+        "marks": 16,
+        "pages": 8,
+        "file": "notes/CO/CO6K/DFH/CO6K_DFH_316315_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Basics of Hacking",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/CO/CO6K/DFH/CO6K_DFH_316315_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Hacking Techniques",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/CO/CO6K/DFH/CO6K_DFH_316315_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "MAL",
+      "code": "316316",
+      "title": "Machine Learning",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Machine Learning",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/CO/CO6K/MAL/CO6K_MAL_316316_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Data Preprocessing",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/CO/CO6K/MAL/CO6K_MAL_316316_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Feature Selection",
+        "marks": 10,
+        "pages": 6,
+        "file": "notes/CO/CO6K/MAL/CO6K_MAL_316316_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Supervised Learning",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/CO/CO6K/MAL/CO6K_MAL_316316_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Unsupervised Learning",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/CO/CO6K/MAL/CO6K_MAL_316316_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": [
+     "RWD (316375)"
+    ]
+   }
+  ]
+ }
+}

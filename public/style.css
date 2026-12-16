@@ -121,3 +121,10 @@ details p{margin:8px 0 0;color:var(--muted);max-width:68ch}
 .soonbadge{font-size:11px;font-weight:700;color:#7a5a00;background:var(--hi);border-radius:4px;padding:1px 5px;margin-left:2px;vertical-align:2px}
 .soonlist{margin:0 0 18px;padding-left:22px;max-width:56ch}
 .soonlist li{margin:4px 0}
+
+.newbadge{background:#16a34a;color:#fff;border-radius:6px;padding:0 5px;font-size:.7em;margin-left:3px}
+h3.course{margin:22px 0 6px;font-size:1.05rem}
+h3.course small{font-weight:400;color:#5b6170;margin-left:6px}
+.soonbox{border:2px dashed #c9d3ea;border-radius:12px;padding:20px;max-width:620px}
+.soonbox h2{margin:6px 0}
+.soonbox .j{display:inline-block;margin-top:8px}
