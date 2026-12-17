@@ -415,6 +415,924 @@
      "RWD (316375)"
     ]
    }
+  ],
+  "IF": [
+   {
+    "sem": 2,
+    "courses": [
+     {
+      "abbr": "AMS",
+      "code": "312301",
+      "title": "Applied Mathematics",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Indefinite Integration",
+        "marks": 20,
+        "pages": 6,
+        "file": "notes/IF/IF2K/AMS/IF2K_AMS_312301_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Definite Integration",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/IF/IF2K/AMS/IF2K_AMS_312301_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Differential Equation",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF2K/AMS/IF2K_AMS_312301_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Numerical Methods",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/IF/IF2K/AMS/IF2K_AMS_312301_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Probability Distribution",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF2K/AMS/IF2K_AMS_312301_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "PIC",
+      "code": "312303",
+      "title": "Programming in 'C'",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basics of 'C' Programming",
+        "marks": 12,
+        "pages": 7,
+        "file": "notes/IF/IF2K/PIC/IF2K_PIC_312303_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Control Structures",
+        "marks": 16,
+        "pages": 10,
+        "file": "notes/IF/IF2K/PIC/IF2K_PIC_312303_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Arrays and Structure",
+        "marks": 16,
+        "pages": 9,
+        "file": "notes/IF/IF2K/PIC/IF2K_PIC_312303_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Functions",
+        "marks": 14,
+        "pages": 8,
+        "file": "notes/IF/IF2K/PIC/IF2K_PIC_312303_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Pointers",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/IF/IF2K/PIC/IF2K_PIC_312303_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 4,
+    "courses": [
+     {
+      "abbr": "JPR",
+      "code": "314317",
+      "title": "Java Programming",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basic Syntactical Constructs in Java",
+        "marks": 12,
+        "pages": 17,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Inheritance, Interface and Packages",
+        "marks": 12,
+        "pages": 10,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Exception Handling and Multithreading",
+        "marks": 12,
+        "pages": 9,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Event Handling using AWT & Swing Components",
+        "marks": 16,
+        "pages": 11,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Basics of Network Programming",
+        "marks": 10,
+        "pages": 9,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit5_Notes.pdf"
+       },
+       {
+        "n": 6,
+        "title": "Interacting with Database",
+        "marks": 8,
+        "pages": 6,
+        "file": "notes/IF/IF4K/JPR/IF4K_JPR_314317_Unit6_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DCN",
+      "code": "314318",
+      "title": "Data Communication and Computer Network",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Fundamentals of Data Communication and Computer Network",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/IF/IF4K/DCN/IF4K_DCN_314318_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Transmission Media and Switching",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/IF/IF4K/DCN/IF4K_DCN_314318_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Error Detection and Correction",
+        "marks": 14,
+        "pages": 7,
+        "file": "notes/IF/IF4K/DCN/IF4K_DCN_314318_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Network Communication Models",
+        "marks": 18,
+        "pages": 9,
+        "file": "notes/IF/IF4K/DCN/IF4K_DCN_314318_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Network Topologies and Network Devices",
+        "marks": 8,
+        "pages": 5,
+        "file": "notes/IF/IF4K/DCN/IF4K_DCN_314318_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "INS",
+      "code": "314319",
+      "title": "Information Security",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Information Security",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/IF/IF4K/INS/IF4K_INS_314319_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "User Authentication and Access Control",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/IF/IF4K/INS/IF4K_INS_314319_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Fundamentals of Cryptography",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/IF/IF4K/INS/IF4K_INS_314319_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Encryption Algorithms",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/IF/IF4K/INS/IF4K_INS_314319_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Internet Security and Cyber Law",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/IF/IF4K/INS/IF4K_INS_314319_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 6,
+    "courses": [
+     {
+      "abbr": "WMN",
+      "code": "316325",
+      "title": "Wireless and Mobile Network",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to GSM",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/IF/IF6K/WMN/IF6K_WMN_316325_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "GPRS and Mobile Data Communication",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/IF/IF6K/WMN/IF6K_WMN_316325_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Wireless Application Protocols and 3G Mobile Services",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF6K/WMN/IF6K_WMN_316325_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Introduction to 5G Technology",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/IF/IF6K/WMN/IF6K_WMN_316325_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Wireless Network Technologies",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/IF/IF6K/WMN/IF6K_WMN_316325_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DFH",
+      "code": "316315",
+      "title": "Digital Forensic and Hacking Techniques",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Digital Forensics",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DFH/IF6K_DFH_316315_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Digital Forensic Investigation Models",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DFH/IF6K_DFH_316315_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Digital Evidences",
+        "marks": 16,
+        "pages": 8,
+        "file": "notes/IF/IF6K/DFH/IF6K_DFH_316315_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Basics of Hacking",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DFH/IF6K_DFH_316315_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Hacking Techniques",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DFH/IF6K_DFH_316315_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "MAL",
+      "code": "316316",
+      "title": "Machine Learning",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Machine Learning",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF6K/MAL/IF6K_MAL_316316_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Data Preprocessing",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/IF/IF6K/MAL/IF6K_MAL_316316_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Feature Selection",
+        "marks": 10,
+        "pages": 6,
+        "file": "notes/IF/IF6K/MAL/IF6K_MAL_316316_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Supervised Learning",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/IF/IF6K/MAL/IF6K_MAL_316316_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Unsupervised Learning",
+        "marks": 16,
+        "pages": 6,
+        "file": "notes/IF/IF6K/MAL/IF6K_MAL_316316_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DWM",
+      "code": "316321",
+      "title": "Data Warehousing with Mining Techniques",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basics of Data Warehousing",
+        "marks": 18,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DWM/IF6K_DWM_316321_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Data Warehouse Modelling \u2013 Data Cube and OLAP",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DWM/IF6K_DWM_316321_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Basics of Data Mining",
+        "marks": 14,
+        "pages": 4,
+        "file": "notes/IF/IF6K/DWM/IF6K_DWM_316321_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Classification Techniques",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/IF/IF6K/DWM/IF6K_DWM_316321_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Cluster Analysis",
+        "marks": 10,
+        "pages": 4,
+        "file": "notes/IF/IF6K/DWM/IF6K_DWM_316321_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": [
+     "RWD (316375)"
+    ]
+   }
+  ],
+  "AN": [
+   {
+    "sem": 2,
+    "courses": [
+     {
+      "abbr": "AMS",
+      "code": "312301",
+      "title": "Applied Mathematics",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Indefinite Integration",
+        "marks": 20,
+        "pages": 6,
+        "file": "notes/AN/AN2K/AMS/AN2K_AMS_312301_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Definite Integration",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/AN/AN2K/AMS/AN2K_AMS_312301_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Differential Equation",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN2K/AMS/AN2K_AMS_312301_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Numerical Methods",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN2K/AMS/AN2K_AMS_312301_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Probability Distribution",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN2K/AMS/AN2K_AMS_312301_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "PIC",
+      "code": "312303",
+      "title": "Programming in 'C'",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basics of 'C' Programming",
+        "marks": 12,
+        "pages": 7,
+        "file": "notes/AN/AN2K/PIC/AN2K_PIC_312303_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Control Structures",
+        "marks": 16,
+        "pages": 10,
+        "file": "notes/AN/AN2K/PIC/AN2K_PIC_312303_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Arrays and Structure",
+        "marks": 16,
+        "pages": 9,
+        "file": "notes/AN/AN2K/PIC/AN2K_PIC_312303_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Functions",
+        "marks": 14,
+        "pages": 8,
+        "file": "notes/AN/AN2K/PIC/AN2K_PIC_312303_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Pointers",
+        "marks": 12,
+        "pages": 6,
+        "file": "notes/AN/AN2K/PIC/AN2K_PIC_312303_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 4,
+    "courses": [
+     {
+      "abbr": "JPR",
+      "code": "314317",
+      "title": "Java Programming",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basic Syntactical Constructs in Java",
+        "marks": 12,
+        "pages": 17,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Inheritance, Interface and Packages",
+        "marks": 12,
+        "pages": 10,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Exception Handling and Multithreading",
+        "marks": 12,
+        "pages": 9,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Event Handling using AWT & Swing Components",
+        "marks": 16,
+        "pages": 11,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Basics of Network Programming",
+        "marks": 10,
+        "pages": 9,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit5_Notes.pdf"
+       },
+       {
+        "n": 6,
+        "title": "Interacting with Database",
+        "marks": 8,
+        "pages": 6,
+        "file": "notes/AN/AN4K/JPR/AN4K_JPR_314317_Unit6_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DCN",
+      "code": "314318",
+      "title": "Data Communication and Computer Network",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Fundamentals of Data Communication and Computer Network",
+        "marks": 16,
+        "pages": 7,
+        "file": "notes/AN/AN4K/DCN/AN4K_DCN_314318_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Transmission Media and Switching",
+        "marks": 14,
+        "pages": 6,
+        "file": "notes/AN/AN4K/DCN/AN4K_DCN_314318_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Error Detection and Correction",
+        "marks": 14,
+        "pages": 7,
+        "file": "notes/AN/AN4K/DCN/AN4K_DCN_314318_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Network Communication Models",
+        "marks": 18,
+        "pages": 9,
+        "file": "notes/AN/AN4K/DCN/AN4K_DCN_314318_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Network Topologies and Network Devices",
+        "marks": 8,
+        "pages": 5,
+        "file": "notes/AN/AN4K/DCN/AN4K_DCN_314318_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "MML",
+      "code": "314320",
+      "title": "Mathematics for Machine Learning",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Partial Differentiation",
+        "marks": 14,
+        "pages": 4,
+        "file": "notes/AN/AN4K/MML/AN4K_MML_314320_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Matrices",
+        "marks": 20,
+        "pages": 4,
+        "file": "notes/AN/AN4K/MML/AN4K_MML_314320_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Vectors and Tensors",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN4K/MML/AN4K_MML_314320_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Numerical Differentiation and Integration",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/AN/AN4K/MML/AN4K_MML_314320_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Linear Programming Problems",
+        "marks": 10,
+        "pages": 4,
+        "file": "notes/AN/AN4K/MML/AN4K_MML_314320_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "MIC",
+      "code": "314321",
+      "title": "Microprocessor Programming",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "8086 - 16 Bit Microprocessor",
+        "marks": 14,
+        "pages": 8,
+        "file": "notes/AN/AN4K/MIC/AN4K_MIC_314321_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "The Art of Assembly Language Programming",
+        "marks": 8,
+        "pages": 6,
+        "file": "notes/AN/AN4K/MIC/AN4K_MIC_314321_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Instruction Set of 8086 Microprocessor",
+        "marks": 18,
+        "pages": 8,
+        "file": "notes/AN/AN4K/MIC/AN4K_MIC_314321_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Assembly Language Programming",
+        "marks": 20,
+        "pages": 15,
+        "file": "notes/AN/AN4K/MIC/AN4K_MIC_314321_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Procedure and Macro",
+        "marks": 10,
+        "pages": 6,
+        "file": "notes/AN/AN4K/MIC/AN4K_MIC_314321_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": []
+   },
+   {
+    "sem": 6,
+    "courses": [
+     {
+      "abbr": "BDA",
+      "code": "316318",
+      "title": "Big Data Analytics",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Big Data",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN6K/BDA/AN6K_BDA_316318_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Introduction to Hadoop and MapReduce",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/AN/AN6K/BDA/AN6K_BDA_316318_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "NoSQL Databases and Big Data Management",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN6K/BDA/AN6K_BDA_316318_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Hive and Pig",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/BDA/AN6K_BDA_316318_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Spark and Real-Time Analytics",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/AN/AN6K/BDA/AN6K_BDA_316318_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "PIP",
+      "code": "316319",
+      "title": "Principles of Image Processing",
+      "kind": "core",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Image Processing",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN6K/PIP/AN6K_PIP_316319_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Image Enhancement in Spatial Domain and Frequency Domain",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/PIP/AN6K_PIP_316319_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Image Compression and Image Segmentation",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/PIP/AN6K_PIP_316319_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Image Restoration",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/PIP/AN6K_PIP_316319_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Image Analysis",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/AN/AN6K/PIP/AN6K_PIP_316319_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "AAM",
+      "code": "316320",
+      "title": "Advanced Algorithms in AI & ML",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "ML Models and Features Engineering",
+        "marks": 10,
+        "pages": 4,
+        "file": "notes/AN/AN6K/AAM/AN6K_AAM_316320_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Supervised and Unsupervised Learning Algorithms",
+        "marks": 18,
+        "pages": 5,
+        "file": "notes/AN/AN6K/AAM/AN6K_AAM_316320_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Artificial Neural Networks",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/AAM/AN6K_AAM_316320_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Convolutional Neural Networks",
+        "marks": 14,
+        "pages": 5,
+        "file": "notes/AN/AN6K/AAM/AN6K_AAM_316320_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Deep Learning for Sequential Data and Image Data",
+        "marks": 14,
+        "pages": 4,
+        "file": "notes/AN/AN6K/AAM/AN6K_AAM_316320_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "DWM",
+      "code": "316321",
+      "title": "Data Warehousing with Mining Techniques",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Basics of Data Warehousing",
+        "marks": 18,
+        "pages": 5,
+        "file": "notes/AN/AN6K/DWM/AN6K_DWM_316321_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Data Warehouse Modelling \u2013 Data Cube and OLAP",
+        "marks": 16,
+        "pages": 5,
+        "file": "notes/AN/AN6K/DWM/AN6K_DWM_316321_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "Basics of Data Mining",
+        "marks": 14,
+        "pages": 4,
+        "file": "notes/AN/AN6K/DWM/AN6K_DWM_316321_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Classification Techniques",
+        "marks": 12,
+        "pages": 5,
+        "file": "notes/AN/AN6K/DWM/AN6K_DWM_316321_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Cluster Analysis",
+        "marks": 10,
+        "pages": 4,
+        "file": "notes/AN/AN6K/DWM/AN6K_DWM_316321_Unit5_Notes.pdf"
+       }
+      ]
+     },
+     {
+      "abbr": "RFL",
+      "code": "316323",
+      "title": "Reinforcement Learning",
+      "kind": "elective",
+      "units": [
+       {
+        "n": 1,
+        "title": "Introduction to Reinforcement Learning",
+        "marks": 20,
+        "pages": 5,
+        "file": "notes/AN/AN6K/RFL/AN6K_RFL_316323_Unit1_Notes.pdf"
+       },
+       {
+        "n": 2,
+        "title": "Markov Decision Processes (MDPs)",
+        "marks": 14,
+        "pages": 4,
+        "file": "notes/AN/AN6K/RFL/AN6K_RFL_316323_Unit2_Notes.pdf"
+       },
+       {
+        "n": 3,
+        "title": "The Bellman Equation and Dynamic Programming",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/AN/AN6K/RFL/AN6K_RFL_316323_Unit3_Notes.pdf"
+       },
+       {
+        "n": 4,
+        "title": "Monte Carlo (MC) Methods",
+        "marks": 12,
+        "pages": 3,
+        "file": "notes/AN/AN6K/RFL/AN6K_RFL_316323_Unit4_Notes.pdf"
+       },
+       {
+        "n": 5,
+        "title": "Temporal Difference (TD) Learning",
+        "marks": 12,
+        "pages": 4,
+        "file": "notes/AN/AN6K/RFL/AN6K_RFL_316323_Unit5_Notes.pdf"
+       }
+      ]
+     }
+    ],
+    "soon": [
+     "RWD (316375)"
+    ]
+   }
   ]
  }
 }
