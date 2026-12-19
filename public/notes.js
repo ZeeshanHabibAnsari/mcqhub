@@ -37,7 +37,7 @@ function render() {
   if (!state.b || !state.s) { out.innerHTML = `<p class="empty">Choose your branch and semester above to see the notes.</p>`; return; }
   const name = BRANCHES.find((x) => x[0] === state.b);
   const tag = `${state.b}${state.s}K`;
-  if (!ready(state.b)) { out.innerHTML = soon(`${name[1]} notes are on the way`, `Notes for ${esc(name[2])} are being prepared. CO, IF, AIML and Civil (CE) notes for 2nd, 4th and 6th semester are out now.`); return; }
+  if (!ready(state.b)) { out.innerHTML = soon(`${name[1]} notes are on the way`, `Notes for ${esc(name[2])} are being prepared. CO, IF, AIML, Civil (CE) and Mechanical (ME) notes for 2nd, 4th and 6th semester are out now.`); return; }
   const sem = DATA.branches[state.b].find((x) => x.sem === state.s);
   if (!sem) { out.innerHTML = soon(`${tag} notes are on the way`, `Notes for the ${SEM_NAMES[state.s]} semester will be added after the Summer 2027 semesters (2nd, 4th, 6th).`); return; }
   const core = sem.courses.filter((c) => c.kind === "core"), el = sem.courses.filter((c) => c.kind === "elective");
