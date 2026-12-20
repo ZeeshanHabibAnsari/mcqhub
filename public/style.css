@@ -133,3 +133,15 @@ h3.course small{font-weight:400;color:#5b6170;margin-left:6px}
 .vw{display:inline-flex;align-items:center;gap:6px;color:var(--ink);background:#fff;border:2px solid var(--ink);text-decoration:none;font-weight:700;padding:7px 12px;border-radius:6px;white-space:nowrap}
 .vw:hover{background:#eef3ff}
 .vw svg{width:16px;height:16px}
+
+/* subject jump row on the notes page */
+.jump{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;margin:0 0 4px;scrollbar-width:thin}
+.jump a{flex:none;border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;text-decoration:none;background:#fff;font-size:.95rem}
+.jump a:hover{background:var(--ink);color:#fff}
+.jump i{font-style:normal;font-weight:400;font-size:.78rem;opacity:.75}
+h3.course{scroll-margin-top:12px}
+.totop{margin:18px 0 0}.totop a{font-weight:700}
+/* home-page notes banner */
+.notesbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#e8f6ee;border:2px solid #1f8f4e;border-radius:8px;padding:14px 18px;margin:0 0 18px;text-decoration:none;color:#14532d}
+.notesbar b{font-size:1.05rem}.notesbar span{flex:1 1 220px}
+.notesbar em{font-style:normal;font-weight:700;background:#1f8f4e;color:#fff;border-radius:999px;padding:6px 14px;white-space:nowrap}

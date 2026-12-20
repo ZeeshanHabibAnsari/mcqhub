@@ -4,7 +4,7 @@ const SEM_NAMES = ["", "1st", "2nd", "3rd", "4th", "5th", "6th"];
 const BRANCHES = [
   ["CO", "CO", "Computer Engineering"], ["IF", "IF", "Information Technology"], ["AN", "AIML", "AN · AI & Machine Learning"],
   ["ME", "ME", "Mechanical Engineering"], ["CE", "CE", "Civil Engineering"], ["EE", "EE", "Electrical Engineering"],
-  ["EJ", "EJ", "Electronics & Telecommunication"], ["AO", "AO", "Automation & Robotics"]];
+  ["EJ", "EJ", "Electronics & Telecommunication"]];
 const EYE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 3C4.4 3 1.7 5.6 1 8c.7 2.4 3.4 5 7 5s6.3-2.6 7-5c-.7-2.4-3.4-5-7-5zm0 8.2A3.2 3.2 0 1 1 8 4.8a3.2 3.2 0 0 1 0 6.4zM8 6.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/></svg>';
 const ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M7 1h2v7.6l2.3-2.3 1.4 1.4L8 12.4 3.3 7.7l1.4-1.4L7 8.6V1zM2 13h12v2H2z"/></svg>';
 let DATA = null;
@@ -29,7 +29,7 @@ function course(c) {
   const units = c.units.map((u) => `<li class="row"><div><div class="name">Unit ${u.n}: ${esc(u.title)}</div>
     <div class="meta"><span>${u.marks} marks</span><span>${u.pages} pages</span></div></div>
     <div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(u.file)}">${EYE}View</a><a class="dl" href="${u.file}" download>${ICON}Download</a></div></li>`).join("");
-  return `<h3 class="course">${esc(c.title)} <small>${c.abbr} · ${c.code}</small></h3><ul class="list">${units}</ul>`;
+  return `<h3 class="course" id="c-${c.abbr}">${esc(c.title)} <small>${c.abbr} · ${c.code}</small></h3><ul class="list">${units}</ul>`;
 }
 
 function render() {
@@ -42,9 +42,11 @@ function render() {
   if (!sem) { out.innerHTML = soon(`${tag} notes are on the way`, `Notes for the ${SEM_NAMES[state.s]} semester will be added after the Summer 2027 semesters (2nd, 4th, 6th).`); return; }
   const core = sem.courses.filter((c) => c.kind === "core"), el = sem.courses.filter((c) => c.kind === "elective");
   let h = `<h2>${name[1]} ${SEM_NAMES[state.s]} semester notes (${tag})</h2><p class="sub">${esc(name[2])} · K scheme · theory courses · one PDF per unit</p>`;
+  h += `<nav class="jump" aria-label="Jump to a subject">${sem.courses.map((c) => `<a href="#c-${c.abbr}" title="${esc(c.title)}">${c.abbr}${c.kind === "elective" ? " <i>elective</i>" : ""}</a>`).join("")}</nav>`;
   h += core.map(course).join("");
   if (el.length) h += `<p class="group">Electives: you study any one</p>` + el.map(course).join("");
   if (sem.soon.length) h += `<p class="group">Coming soon: ${sem.soon.map(esc).join(", ")}</p>`;
+  h += `<p class="totop"><a href="#top">↑ Change branch or semester</a></p>`;
   h += `<p class="share">Friends in ${tag}? <button type="button" id="sharebtn">Copy link to this page</button></p>`;
   out.innerHTML = h;
   $("sharebtn").onclick = async () => {
