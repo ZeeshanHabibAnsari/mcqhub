@@ -148,3 +148,10 @@ h3.course{scroll-margin-top:12px}
 
 /* marks analysis row */
 .row.ana{background:#fff8d6;border-left:5px solid #e0453a;padding-left:12px;padding-right:12px}
+
+/* exam calendar */
+.alertbar{background:#fff0ee;border-color:#c8382d;color:#7a1f17}.alertbar em{background:#c8382d}
+.caltab{overflow-x:auto;background:#fff;border-radius:8px;border:1px solid #d5deec}
+.caltab table{width:100%;border-collapse:collapse}.caltab th,.caltab td{padding:11px 12px;text-align:left;border-bottom:1px solid #e2e8f2;vertical-align:top}
+.caltab thead th{background:#eef3fa}.caltab .old{color:#5b6170}.caltab .new{font-weight:700;color:#14532d}.caltab .big .new{background:#e8f6ee}
+.calacts{margin:14px 0}.calsec .notesbar{margin-top:18px}
