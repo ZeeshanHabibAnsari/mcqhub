@@ -32,10 +32,15 @@ function course(c) {
   const an = c.analysis ? `<li class="row ana"><div><div class="name">Marks analysis + important topics</div>
     <div class="meta"><span>Which unit to study first</span><span>${c.analysis.pages} pages</span></div></div>
     <div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(c.analysis.file)}">${EYE}View</a><a class="dl" href="${c.analysis.file}" download>${ICON}Download</a></div></li>` : "";
-  const py = c.pyq ? `<li class="row ana"><div><div class="name">PYQ: ${c.pyq.exams.length} MSBTE question paper${c.pyq.exams.length > 1 ? "s" : ""} <small class="newbadge">new</small></div>
+  const py = c.pyq ? `<li class="row ana"><div><div class="name">PYQ: ${c.pyq.exams.length} MSBTE question paper${c.pyq.exams.length > 1 ? "s" : ""}</div>
     <div class="meta"><span>${c.pyq.exams.map(esc).join(", ")}</span><span>${c.pyq.pages} pages</span></div></div>
     <div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(c.pyq.file)}">${EYE}View</a><a class="dl" href="${c.pyq.file}" download>${ICON}Download</a></div></li>` : "";
-  return `<h3 class="course" id="c-${c.abbr}">${esc(c.title)} <small>${c.abbr} · ${c.code}</small></h3><ul class="list">${an}${py}${units}</ul>`;
+  const iss = (k, name, tip) => c[k] ? `<li class="row ana"><div><div class="name">${name(c[k].papers)} <small class="newbadge">new</small></div>
+    <div class="meta"><span>${tip}</span><span>${c[k].exams.map(esc).join(", ")}</span><span>${c[k].pages} pages</span></div></div>
+    <div class="acts"><a class="vw" href="view.html?f=${encodeURIComponent(c[k].file)}">${EYE}View</a><a class="dl" href="${c[k].file}" download>${ICON}Download</a></div></li>` : "";
+  const mo = iss("model", (n) => `MSBTE model answers: ${n} paper${n > 1 ? "s" : ""} (I-Scheme)`, "See how to write answers");
+  const ex = iss("extra", (n) => `Extra practice: ${n} I-Scheme question papers`, "Old scheme, similar subject");
+  return `<h3 class="course" id="c-${c.abbr}">${esc(c.title)} <small>${c.abbr} · ${c.code}</small></h3><ul class="list">${an}${py}${mo}${ex}${units}</ul>`;
 }
 
 function render() {
@@ -47,7 +52,7 @@ function render() {
   const sem = DATA.branches[state.b].find((x) => x.sem === state.s);
   if (!sem) { out.innerHTML = soon(`${tag} notes are on the way`, `Notes for the ${SEM_NAMES[state.s]} semester will be added after the Summer 2027 semesters (2nd, 4th, 6th).`); return; }
   const core = sem.courses.filter((c) => c.kind === "core"), el = sem.courses.filter((c) => c.kind === "elective");
-  let h = `<h2>${name[1]} ${SEM_NAMES[state.s]} semester notes, PYQ + marks analysis (${tag})</h2><p class="sub">${esc(name[2])} · K scheme · theory courses · one PDF per unit</p>`;
+  let h = `<h2>${name[1]} ${SEM_NAMES[state.s]} semester notes, PYQ + model answers (${tag})</h2><p class="sub">${esc(name[2])} · K scheme · theory courses · one PDF per unit</p>`;
   h += `<nav class="jump" aria-label="Jump to a subject">${sem.courses.map((c) => `<a href="#c-${c.abbr}" title="${esc(c.title)}">${c.abbr}${c.kind === "elective" ? " <i>elective</i>" : ""}</a>`).join("")}</nav>`;
   h += core.map(course).join("");
   if (el.length) h += `<p class="group">Electives: you study any one</p>` + el.map(course).join("");
